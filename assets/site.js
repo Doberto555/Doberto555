@@ -27,7 +27,7 @@
     sFront: 'Frontend', sBack: 'Backend &amp; données', sOps: 'Infra &amp; workflow', tPush: 'Notifications push',
     workKicker: '03 · Projets', workTitle: 'Projet phare et produits en ligne.',
     workDesc: 'Des produits que j’ai conçus, développés et déployés moi-même. La plupart sont en production aujourd’hui.',
-    chipFeatured: 'À la une', amEyebrow: 'Marketplace · Haïti',
+    chipFeatured: 'À la une', amKey: 'Fonctionnalités clés', amEyebrow: 'Marketplace · Haïti',
     amDesc: 'Une plateforme de petites annonces conçue pour Haïti, où l’on peut acheter, vendre et discuter sur le web ou depuis une application Android native.',
     am1: 'Annonces avec photos et vidéo', am2: 'Messagerie en temps réel et offres', am3: 'Suivi des vendeurs, alertes de baisse de prix',
     am4: 'Pages boutique avec QR codes', am5: 'Boost &amp; Boutik Pro via MonCash / NatCash', am6: 'PWA avec notifications push',
