@@ -1,31 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Page Not Found | DOBERTO MRLIT DEV</title>
-<meta name="robots" content="noindex,follow"><meta name="theme-color" content="#07090d"><meta name="color-scheme" content="dark light">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>try{const t=localStorage.getItem('doberto-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(_){document.documentElement.dataset.theme='dark'}</script>
+<title>Page not found | DOBERTO MRLIT DEV</title>
+<meta name="robots" content="noindex,follow"><meta name="theme-color" content="#08090c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('doberto-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/portfolio.css?v=20260912-pro1">
-<link rel="stylesheet" href="assets/portfolio-polish.css?v=20260905-cinematic7">
-<link rel="stylesheet" href="assets/preferences.css?v=20260905-cinematic2">
-<link rel="stylesheet" href="assets/final-clean.css?v=20261001-pages5">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261204-v2">
+<style>.nf{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}.nf b{display:block;font:800 clamp(90px,18vw,180px)/1 Inter,sans-serif;letter-spacing:-.05em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.nf h1{font-size:clamp(24px,3vw,34px);margin:8px 0}.nf p{color:var(--muted);margin:0 0 28px}.nf .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}</style>
 </head>
-<body class="notfound-page">
-<main class="notfound-shell">
-  <section class="notfound-card">
-    <div class="notfound-code">404</div>
-    <div class="kicker">Page not found</div>
-    <h1>This page moved or does not exist</h1>
-    <p>Use the portfolio navigation below to continue to the right place</p>
-    <div class="notfound-actions">
-      <a class="btn btn-primary" href="index.html">Home</a>
-      <a class="btn" href="projects.html">Projects</a>
-      <a class="btn" href="contact.html">Contact</a>
-    </div>
-  </section>
-</main>
+<body>
+<div class="bg-fx" aria-hidden="true"></div>
+<main class="nf"><div>
+  <b>404</b>
+  <h1>This page does not exist</h1>
+  <p>Cette page n’existe pas ou a été déplacée.</p>
+  <div class="row"><a class="btn btn-primary" href="/">Home</a><a class="btn" href="/#work">Projects</a><a class="btn" href="/#contact">Contact</a></div>
+</div></main>
 </body>
 </html>
