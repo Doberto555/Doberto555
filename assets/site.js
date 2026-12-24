@@ -158,7 +158,7 @@
   form?.addEventListener('submit', e => {
     e.preventDefault();
     if (!form.msg.value.trim()) { form.msg.focus(); return; }
-    window.open('https://wa.me/16728942985?text=' + encodeURIComponent(briefText()), '_blank', 'noopener');
+    window.open('https://wa.me/50935878442?text=' + encodeURIComponent(briefText()), '_blank', 'noopener');
   });
   $('#mailBtn')?.addEventListener('click', e => {
     e.preventDefault();
